@@ -16,4 +16,4 @@
 	url = https://github.com/tsprass/prtree
 [submodule "PTSR"]
 	path = PTSR
-	url = https://github.com/cran/PTSR
+	url = https://github.com/tsprass/ptsr
