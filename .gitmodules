@@ -7,7 +7,7 @@
 	url = https://github.com/tsprass/btsr
 [submodule "DCCA"]
 	path = DCCA
-	url = https://github.com/cran/DCCA
+	url = https://github.com/tsprass/dcca
 [submodule "PPMiss"]
 	path = PPMiss
 	url = https://github.com/tsprass/ppmiss
